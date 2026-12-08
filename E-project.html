@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Report on a noble prize winner scientist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- CSS -->
     <style>
@@ -111,8 +112,48 @@
         color: white;
         padding: 20px;
         padding-top: 50px;
+        
+    }
+     
+    #Edu{
+        
+        border: 1px solid rgb(248, 209, 103);
+        font-size: small;
+        width: 60%;
+        padding: 20px;
+        border-radius: 20px;
+        transition: all 0.1s ease-out;
     }
 
+    #Edu:hover{
+       box-shadow: inset 0 0 10px rgb(248, 236, 201);
+       scale: 1.02;
+    }
+
+    #career{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(177, 172, 172);
+        padding: 20px;
+        padding-top: 50px;
+    }
+
+    #Career-info{
+        margin-top: 20px;
+        border: 1px solid rgb(248, 209, 103);
+        font-size: small;
+        width: 60%;
+        padding: 20px;
+        border-radius: 20px;
+        transition: all 0.1s ease-out;
+    }
+
+    #Career-info:hover{
+       box-shadow: inset 0 0 10px rgb(134, 108, 28);
+       scale: 1.02;
+    }
     
 </style>
 </head>
@@ -121,7 +162,7 @@
   <nav>
     <div id="logo">
          <img id="logoimg" src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Albert Einstein">
-        <h1>Albert Einstein</h1>
+         <h1>Albert Einstein</h1>
     </div>
     <div id="nav-links">
       <ul style="list-style-type: none; display: flex; gap: 20px;">
@@ -204,35 +245,78 @@
 
 <!-- Education Section -->
 
- <section id="education">
-
+<section id="education">
     <p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
 
-        <h1 style="font-size: 2em; margin: 20px; text-decoration: underline; padding-bottom: 50px;">~Education:~</h1>
-        <div class="Edu">
+    <h1 style="text-align: center; font-size: 2em; margin: 20px; text-decoration: underline; padding-bottom: 50px;">~Education:~</h1>
+    <div class="ed" style="display: flex; gap: 20px; align-items: center; justify-content: center;">
+    <img style="height: 600px; width: 430px; border: 1px solid whitesmoke;" src="https://cdn.thecollector.com/wp-content/uploads/2025/03/albert-einstein-high-school-diploma.jpg?width=734&quality=70" alt="">
+ 
+    <div id="Edu">
          
-    <h2 style="margin-left: 20px; padding-bottom: 20px;"><u>Early Schooling in Germany</u></h2>
-    <p style="padding-left: 100px; width: 80%; height: fit-content;">
-    <b>• Elementary school in Munich:</b> Einstein began his formal schooling around 1886 in Munich, Germany, alongside home lessons in Judaism and violin lessons that lasted from age six to thirteen. <br>
-    <br><b>• Luitpold Gymnasium (Munich):</b> Around 1888, he entered this secondary school. He disliked the rigid, Prussian-style discipline there, though he dove into mathematics—including calculus—on his own around 1891. <br>
-    <br><b>• Leaving school (1894):</b> When his family moved to Milan, Italy, Einstein stayed behind in Munich at first, then left school before finishing. <br> </p>
+     <h2 style="margin-left: 20px; padding-bottom: 20px;"><u>Early Schooling in Germany</u></h2>
+     <p style="padding-left: 100px; width: 80%; height: fit-content;">
+     <b>• Elementary school in Munich:</b> Einstein began his formal schooling around 1886 in Munich, Germany, alongside home lessons in Judaism and violin lessons that lasted from age six to thirteen. <br>
+     <br><b>• Luitpold Gymnasium (Munich):</b> Around 1888, he entered this secondary school. He disliked the rigid, Prussian-style discipline there, though he dove into mathematics—including calculus—on his own around 1891. <br>
+     <br><b>• Leaving school (1894):</b> When his family moved to Milan, Italy, Einstein stayed behind in Munich at first, then left school before finishing. <br> </p>
     
-<h2 style="margin-left: 20px; padding-bottom: 20px; padding-top: 40px;"><u>Secondary School & Polytechnic Entry in Switzerland</u></h2>
-    <p style="padding-left: 100px; width: 80%; height: fit-content;">
-<b>• Failed entrance exam (1895):</b> At 16, he took the entrance exam for the Swiss Federal Polytechnic School (ETH Zurich) to study electrical engineering. He excelled in math and science but failed non-technical subjects like languages and general subjects. <br>
-<br><b>• Cantonal school in Aarau (1895–1896):</b> Following advice from the school's rector, Einstein attended secondary school in Aarau, Switzerland. He thrived in its more open, independent-thinking environment. <br>
-<br><b>• Swiss Federal Polytechnic School (1896–1900):</b> After passing the entrance requirements, he enrolled in October 1896 to train as a physics and mathematics teacher. He graduated in 1900 and received his teaching diploma in 1901. <br>
-    </p>
+     <h2 style="margin-left: 20px; padding-bottom: 20px; padding-top: 40px;"><u>Secondary School & Polytechnic Entry in Switzerland</u></h2>
+     <p style="padding-left: 100px; width: 80%; height: fit-content;">
+     <b>• Failed entrance exam (1895):</b> At 16, he took the entrance exam for the Swiss Federal Polytechnic School (ETH Zurich) to study electrical engineering. He excelled in math and science but failed non-technical subjects like languages and general subjects. <br>
+     <br><b>• Cantonal school in Aarau (1895–1896):</b> Following advice from the school's rector, Einstein attended secondary school in Aarau, Switzerland. He thrived in its more open, independent-thinking environment. <br>
+     <br><b>• Swiss Federal Polytechnic School (1896–1900):</b> After passing the entrance requirements, he enrolled in October 1896 to train as a physics and mathematics teacher. He graduated in 1900 and received his teaching diploma in 1901. <br>
+     </p>
 
 
-<h2 style="margin-left: 20px; padding-bottom: 20px; padding-top: 40px;"><u>Doctorate & Academic Milestones</u></h2>
-    <p style="padding-left: 100px; width: 80%; height: fit-content;">
-<br><b>• University of Zurich PhD (1905):</b> While working at the Swiss Patent Office in Bern, Einstein completed his doctoral dissertation, A New Determination of Molecular Dimensions, earning his doctorate from the University of Zurich in 1905 under advisor Alfred Kleiner. <br>
-<br><b>• Habilitation at the University of Bern (1908):</b> He earned his Habilitation—a post-doctoral qualification required to lecture at German-speaking universities—and became a Privatdozent (lecturer) in Bern. <br>
-    </p>
-    </div>
+     <h2 style="margin-left: 20px; padding-bottom: 20px; padding-top: 40px;"><u>Doctorate & Academic Milestones</u></h2>
+     <p style="padding-left: 100px; width: 80%; height: fit-content;">
+     <br><b>• University of Zurich PhD (1905):</b> While working at the Swiss Patent Office in Bern, Einstein completed his doctoral dissertation, A New Determination of Molecular Dimensions, earning his doctorate from the University of Zurich in 1905 under advisor Alfred Kleiner. <br>
+     <br><b>• Habilitation at the University of Bern (1908):</b> He earned his Habilitation—a post-doctoral qualification required to lecture at German-speaking universities—and became a Privatdozent (lecturer) in Bern. <br>
+     </p>
+</div>
+ </div>
 <p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
 
+</section>
+
+<!-- Career section -->
+<section id="career">
+ <p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
+ <h1 style="text-align: center; text-decoration: underline; font-size: 2em; margin: 20px;">~Career:~</h1>
+  
+ <div id="Career" style="display: flex; gap: 20px; align-items: center; justify-content: center;">
+  <img style="height: 600px; width: 430px; border: 1px solid white;" src="https://cdn.thecollector.com/wp-content/uploads/2024/11/albert-einstein-yousuf-karsh.jpg?width=956&quality=70">
+<div id="Career-info">
+    <br> Einstein Struggled a lot to build his career. He was rejected by many universities and colleges. He was also rejected by the Swiss Patent Office. But he never gave up and kept on trying. He struggled to land a university post and took temporary teaching work before securing a patent clerk role.
+    <br> After all those struggling his miracle year came.
+ <h1 style="padding-top: 20px;">"Miracle Year" (1901–1909)</h1>
+
+    <br> <b>• Swiss Patent Office:</b> Worked in Bern (starting as a technical assistant/expert third class, later promoted), using spare hours to do physics research. <br>
+    <br> <b>• 1905 PhD & Papers:</b> Earned his doctorate from the University of Zurich and published four landmark papers in Annalen der Physik: <br>
+	<br> <b>• Photoelectric effect:</b> Proposed light travels in energy quanta (photons). <br>
+	<br> <b>• Brownian motion:</b> Provided a way to measure atoms and molecules, backing atomic theory. <br>
+	<br> <b>• Special relativity:</b> Linked space and time and set the speed of light as constant. <br>
+	<br> <b>• Mass–energy equivalence:</b> Introduced <i>E = mc²</i>.
+
+
+<h1 style="padding-top: 20px;">Rise in European Academia (1908–1933)</h1>
+
+<br> <b>• University posts:</b> Lectured at the University of Bern (1908), then held professorial roles at the University of Zurich (1909), Charles University in Prague (1911), and ETH Zurich (1912). <br>
+<br> <b>• Berlin leadership:</b> Joined the Prussian Academy of Sciences, took a chair at the University of Berlin (no teaching duties), and directed the Kaiser Wilhelm Institute for Physics (1914–1933). <br>
+<br> <b>• General relativity (1915):</b> Recast gravity as the curvature of space-time; observational confirmation (including the 1919 solar eclipse tests) cemented his global fame. <br>
+<br> <b>• Nobel Prize (1921):</b> Awarded the Nobel Prize in Physics for theoretical physics services—especially the law of the photoelectric effect. <br>
+<br> <b>• Quantum & statistical work:</b> Collaborated on ideas that led to Bose–Einstein statistics and condensates, while debating the probabilistic direction of quantum mechanics. <br>
+
+
+<h1 style="padding-top: 20px;">U.S. Years, Activism & Later Work (1933–1955)</h1>
+
+<br> <b>• Institute for Advanced Study:</b> Fled Nazi Germany in 1933 and spent the rest of his career at the Institute for Advanced Study in Princeton, becoming a U.S. citizen in 1940. <br>
+<br> <b>• Nuclear policy & peace:</b> Signed the 1939 letter to President Roosevelt warning about atomic weapons; later co-founded the Emergency Committee of Atomic Scientists and backed nuclear disarmament. <br>
+<br> <b>• Public & civic life:</b> Supported civil liberties, Zionism, and early efforts around the Hebrew University of Jerusalem (and declined Israel's presidency in 1952). <br>
+<br> <b>• Unified field theory:</b> Spent his final decades chasing a single framework uniting gravity and electromagnetism without completing it. <br>
+</div>
+</div>
+<p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
 </section>
 </body>
 </html>          
