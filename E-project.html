@@ -11,6 +11,7 @@
         *{
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
         #logo{
             display: flex;
@@ -166,7 +167,56 @@
         padding: 20px;
         padding-top: 50px;
     }
-    
+
+    #selected-works{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(87, 86, 86);
+        padding: 20px;
+        padding-top: 50px;
+    }
+
+    .paperworks{
+        width: 250px;
+        min-height: 170px;
+        border: 1px solid rgb(248, 209, 103);
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        color: rgb(223, 222, 222);
+        text-align: center;
+        padding: 10px;
+        transition: all 0.1s ease-out;
+    }
+
+    .paperworks:hover{
+        box-shadow: inset 0 0 10px rgb(248, 236, 201);
+        scale: 1.02;
+    }
+
+    .books{
+        width: 250px;
+        min-height: 150px;
+        border: 1px solid rgb(248, 209, 103);
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        /* color: rgb(223, 222, 222); */
+        text-align: center;
+        padding: 10px;
+        transition: all 0.1s ease-out;
+    }
+
+    .books:hover{
+        box-shadow: inset 0 0 10px rgb(248, 236, 201);
+        scale: 1.02;
+    }
 </style>
 </head>
 <body>
@@ -182,8 +232,8 @@
          <li><a href="#education">Education</a></li>
          <li><a href="#career">Career</a></li>
          <li><a href="#researches">Researches</a></li>
-         <li><a href="#awards">Awards & Honors</a></li>
          <li><a href="#selected-works">Selected Works</a></li>
+         <li><a href="#awards">Awards & Honors</a></li>
          <li><a href="#gallery">Gallery</a></li>
          <li><a href="#references">References</a></li>
          <li><a href="#site-map">Site map</a></li>
@@ -398,7 +448,55 @@
 <!-- Selected Works -->
 <section id="selected-works">
  <p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
-   <h1 style="text-align: center; font-size: 2em; margin: 20px; text-decoration: underline; padding-bottom: 50px;">:Selected Works:~</h1>
+   <h1 style="text-align: center; font-size: 2em; margin: 20px; text-decoration: underline; padding-bottom: 30px;">:Selected Works:~</h1>
+   <p style="margin: 20px; font-size: 1.05em;">Albert Einstein’s <b>most influential selected works</b> span both his revolutionary physics papers and his widely read philosophical books:</p>
+   <h2 style="text-align: center; font-size: 1.5em; margin: 20px; text-decoration: underline;">Landmark Scientific Papers:-</h2>
+   <span style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+   <div class="paperworks"><h4>Production & Transformation of light (1905):-</h4><br>
+   <p style="text-align: center;">Introduced light quanta (photons) to explain the photoelectric effect, launching quantum physics and winning him the 1921 Nobel Prize</p></div>
+   <div class="paperworks"><h4>Motion of small particles suspended in liquid (1905):-</h4><br>
+   <p style="text-align: center;">Explained Brownian motion, providing evidence for the existence of atoms and molecules.</p></div>
+   <div class="paperworks"><h4>Does the Inertia of a Body Depend Upon Its Energy-Content? (1905):-</h4><br>
+   <p style="text-align: center;">Proposed and derived the mass–energy equivalence formula, <br> E = mc².</p></div>
+   <div class="paperworks"><h4>The Field Equations of Gravitation (1915):-</h4><br>
+   <p style="text-align: center;">Completed the general theory of relativity, redefining gravity as the curvature of space-time.</p></div>
+   <div class="paperworks"><h4>On the Electrodynamics of Moving Bodies (1905):-</h4><br>
+    <p style="text-align: center;"> Established the special theory of relativity, proving that space and time are relative and the speed of light is constant</p></div>
+   <div class="paperworks"><h4>Can Quantum-Mechanical Description of Physical Reality Be Considered Complete? (1935):-</h4><br>
+    <p style="text-align: center;"> Co-authored with Podolsky and Rosen (the EPR paper), introducing the concept of quantum entanglement.</p></div>
+   <div class="paperworks"><h4>Cosmological Considerations in the Theory of Relativity (1917):-</h4><br>
+    <p style="text-align: center;"> Applied general relativity to the entire universe, founding modern physical cosmology.</p></div>
+    <div class="paperworks"><h4>Quantum Theory of the Monatomic Ideal Gas (1924–1925):-</h4><br>
+    <p style="text-align: center;"> Expanded on Satyendra Nath Bose’s work to predict Bose–Einstein condensates, a fifth state of matter.</p></div>
+   </span>
+   <h2 style="text-align: center; font-size: 1.5em; margin: 20px; text-decoration: underline; padding-top: 50px;">Famous Books & Non-Scientific Collections:-</h2>
+    <span style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 20px;">
+    <div class="books"><h4>Relativity: The Special and the General Theory (1916/1917):-</h4><br>
+    <p style="text-align: center;">Einstein’s famous accessible guide explaining relativity to general readers without heavy mathematics.</p></div>
+    <div class="books"><h4>The Meaning of Relativity (1922):-</h4>
+    <p style="text-align: center;">A technical compilation of his Princeton lectures synthesizing special and general relativity.</p></div>
+    <div class="books"><h4>Why War? (1933):-</h4><br>
+    <p style="text-align: center;">A published exchange of letters with psychologist Sigmund Freud exploring the psychological roots of human conflict and pacifism.</p></div>
+    <div class="books"><h4>The World as I See It (1934):-</h4><br>
+    <p style="text-align: center;">A collection of essays sharing his personal views on science, religion, human rights, and pacifism.</p></div>
+    <div class="books"><h4>The Evolution of Physics (1938):-</h4><br><br>
+    <p style="text-align: center;"> Co-authored with Leopold Infeld, tracing the development of physical ideas from Galileo and Newton to relativity and quantum theory.</p></div>
+    <div class="books"><h4>Out of My Later Years (1950):-</h4><br>
+    <p style="text-align: center;"> A compilation of his later essays on science, atomic energy, ethics, and world government.</p></div>
+ <p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
+</section>
+
+<!-- Awards & Honors' Section -->
+<section id="awards">
+ <p style="margin-top: 50px; margin-bottom: 50px; text-align: center;">___________________________________________________________________________________________________________________________________________________</p>
+    <h1 style="text-align: center; font-size: 2em; margin: 20px; text-decoration: underline; padding-bottom: 30px;">Awards & Honors:-</h1>
+    <div class="Awards"></div>
+    <div class="Awards"></div>
+    <div class="Awards"></div>
+    <div class="Awards"></div>
+    <div class="Awards"></div>
+    <div class="Awards"></div>
+    <div class="Awards"></div>
 </section>
 </body>
-</html>            
+</html>                 
